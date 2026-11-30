@@ -32,16 +32,16 @@
 
 ### Machine learning research
 
-| Project | What it does | Built with |
+| Project | What it does | Status |
 |---|---|---|
-| **Sentinel-2 Foundation Models on EuroSAT** | Compares 7 frozen backbones across 168 linear-probe runs on random and spatial splits. A self-supervised SSL4EO ResNet-50 reaches **94.0% accuracy with only 1% of the labels** (163 images), matching an ImageNet model trained on all 16,200. | PyTorch, TorchGeo, timm |
-| **Sentinel-2 Farm QA Agent** | A local LLM answers quantitative questions about farm imagery by calling six deterministic, provenance-tracked geospatial tools. A numeric grounding verifier rejects any number the tools did not produce. | Qwen2.5, LLM tool calling, Sentinel-2 |
-| **Al-Jawf Center-Pivot Mapping** | Detects and tracks center-pivot irrigated fields in Saudi Arabia from 2019 to 2025, with within-season variability, threshold-sensitivity analysis and field trajectories across seven years. | Sentinel-2 L2A, U-Net, SegFormer |
-| **Medical Imaging Foundation Models** | Label-efficient retinal grading and skin-lesion classification comparing ImageNet, DINOv2, BiomedCLIP and RETFound encoders, with calibration, Grad-CAM faithfulness tests and diffusion-based augmentation. | PyTorch, ViT, DDPM |
-| **Reef Fish Biomass Upscaling** | Predicts reef fish biomass from satellite and oceanographic data with spatial cross-validation and conformal prediction intervals for Red Sea upscaling, plus a Faster R-CNN underwater fish detector. | scikit-learn, Faster R-CNN, MODIS |
-| **Fish Catch Species and Length** | Few-shot species identification with BioCLIP and DINOv2 features, and length estimation in centimetres with MobileSAM and ArUco markers, stress-tested under 8 image perturbations. | BioCLIP, MobileSAM, OpenCV |
+| **[eurosat-sentinel2](https://github.com/kasim672/eurosat-sentinel2)** | Label efficiency of Sentinel-2 foundation models on EuroSAT: 7 frozen backbones, 168 linear-probe runs on random and spatial splits. With 1% of the labels (163 images) the SSL4EO-S12 ResNet-50 reaches 94.0% test accuracy, against 78.9% for the 13-band ImageNet ResNet-50. | Results |
+| **[sentinel2-farm-agent](https://github.com/kasim672/sentinel2-farm-agent)** | A local LLM answers quantitative questions about Sentinel-2 farm imagery by calling deterministic, provenance-tracked geospatial tools; a grounding verifier flags numbers the tools did not produce. 22-question benchmark with two 3B models. | Results |
+| **[aljawf-pivot-mapping](https://github.com/kasim672/aljawf-pivot-mapping)** | Center-pivot irrigated fields in Al-Jawf, Saudi Arabia, 2019 to 2025, from Sentinel-2 L2A. Single-date candidate counts vary up to 1.92x within one season; U-Net and SegFormer training follows a manual label review. | Partial results |
+| **[fish-species-length](https://github.com/kasim672/fish-species-length)** | Species identification (BioCLIP, DINOv2 and ImageNet encoders, zero- and few-shot) and length measurement (MobileSAM, ArUco markers) on fish catch images, under controlled image perturbations. | Pipeline and pre-registered protocol; experiments not yet run |
+| **[reef-fish-biomass](https://github.com/kasim672/reef-fish-biomass)** | Reef fish biomass at 1,376 Reef Life Survey sites from satellite, oceanographic and human-pressure covariates, with spatial cross-validation, prediction intervals and area of applicability for Red Sea upscaling. | Data and models ready; not yet fitted |
+| **[medical-label-efficiency](https://github.com/kasim672/medical-label-efficiency)** | Label-efficient retinal grading and skin-lesion classification (RetinaMNIST, DermaMNIST) with ImageNet, DINOv2, BiomedCLIP and RETFound encoders, calibration, interpretability and diffusion-based augmentation. | Pipeline and pre-registered protocol; experiments not yet run |
 
-<sub>These research repositories are private while the work is in progress. Code and write-ups are available on request.</sub>
+<sub>Status as of December 2026. Each repository reports results only for experiments that have been run.</sub>
 
 ---
 
