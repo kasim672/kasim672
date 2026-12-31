@@ -2,13 +2,11 @@
 
 <p align="center">
   <b>Third-year Computer Engineering student at Vidyalankar Institute of Technology, Mumbai, on the full GSP India Scholarship.</b><br/>
-  Co-author of a published paper on traffic forecasting under sensor failure (IJRSI, 2026). I build machine-learning systems for marine,<br/>
-  medical and satellite images, LLM agents that ground every answer in real tools, and full-stack AI products that real people use.
+  Co-author of a published paper on traffic forecasting under sensor failure (IJRSI, 2026). I build machine-learning systems for marine, medical and satellite images, LLM agents that ground every answer in real tools, and full-stack AI products that real people use.
 </p>
 
 <p align="center">
-  I care about ML that holds up outside the training split: pre-registered hypotheses, spatial cross-validation,<br/>
-  calibrated uncertainty and reproducible pipelines, from raw data to deployed app.
+  I care about ML that holds up outside the training split: pre-registered hypotheses, spatial cross-validation, calibrated uncertainty and reproducible pipelines, from raw data to deployed app.
 </p>
 
 <p align="center">
@@ -61,7 +59,6 @@ S. N. Desai, **K. I. Ghanchi**, A. M. Mirza, A. Khan. *Robustness of Spatio-Temp
 | **[MCP Server for MS Teams](https://github.com/kasim672/mcp-server-msteams)** | Lets AI assistants read and send Microsoft Teams messages through the Model Context Protocol, using standard user sign-in. | TypeScript, MCP |
 | **[LanFlux](https://github.com/kasim672/LanFlux)** | Browser-to-browser file sharing over encrypted WebRTC data channels, with QR codes to invite people to a room. | WebRTC, FastAPI, scikit-learn |
 | **[PromisePulse](https://github.com/kasim672/PromisePulse)** · [live](https://promise-pulse-rose.vercel.app/) | E-commerce intelligence and delivery-risk analytics dashboard. | JavaScript |
-| **[EuroSAT Land Cover](https://github.com/kasim672/Eurosat)** | Classifies Sentinel-2 satellite images into 10 land-cover classes with CNNs and transfer learning. | PyTorch, CNNs |
 
 ---
 
